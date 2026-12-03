@@ -1,0 +1,7 @@
+{"schema":"etai-snapshot-1","version":"test","collected":"2026-12-01T10:00:00Z",
+ "host":{"name":"SRV-FICHIERS","role":"server"},
+ "products":[{"kind":"veeam-agent","name":"Veeam Agent for Microsoft Windows","version":"6.2.0.121","publisher":"Veeam Software Group GmbH"}],
+ "sources":[{"kind":"wsb","channel":"Microsoft-Windows-Backup","readable":true,"events":0},{"kind":"veeam-agent","channel":"Veeam Agent","readable":true,"events":2}],
+ "jobs":[{"kind":"veeam-agent","time":"2026-10-01T22:00:00Z","outcome":"success","event_id":190},{"kind":"veeam-agent","time":"2026-11-30T22:00:00Z","outcome":"failure","event_id":190,"detail":"param3=Failed"}],
+ "volumes":[{"id":"\\\\?\\Volume{d}\\","letter":"D:","fs":"NTFS","capacity":536870912000,"free":10737418240,"system":false}],
+ "shadows":[],"vss_read":true,"gaps":[]}
