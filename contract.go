@@ -13,7 +13,7 @@ import (
 // de restauration) n'est lue que si la console la passe en paramètre :
 // aucune déclaration par défaut, pour ne jamais appliquer celle d'un autre client.
 func contract() *app.Contract {
-	return &app.Contract{Domain: "sauvegarde", Scope: suite.ScopeMachine, Profiles: []app.Profile{{
+	return &app.Contract{Domain: "sauvegardes", Scope: suite.ScopeMachine, Profiles: []app.Profile{{
 		Profile: suite.Profile{ID: "bilan",
 			Label: suite.T3("Sauvegardes de la machine", "Back-ups van de machine", "Machine backups"),
 			Admin: suite.AdminRecommended, Remote: true, DurationS: 20,
