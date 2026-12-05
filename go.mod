@@ -3,7 +3,7 @@ module github.com/maxb1906/etai
 go 1.26.0
 
 require (
-	github.com/maxb1906/socle/v2 v2.0.1
+	github.com/maxb1906/socle/v2 v2.1.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
