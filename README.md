@@ -1,4 +1,4 @@
-# Étai (nom provisoire)
+# Étai
 
 **Audit en lecture seule des sauvegardes d'une machine Windows** — suite d'audit [Géomètre](https://github.com/maxb1906/geometre). Souvent le premier constat d'un audit de PME : « les sauvegardes tournent-elles, et sont-elles restaurables ? »
 
